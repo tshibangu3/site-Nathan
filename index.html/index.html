@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Site Personnel - TP Informatique</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 40px; background-color: #f0f2f5; color: #333; }
+        h1, h2 { color: #2c3e50; text-align: center; border-bottom: 2px solid #e67e; padding-bottom: 10px; }
+        
+        /* SECTION IDENTITÉ - Le style "Carte" */
+        .identity-card { 
+            background: white; 
+            border-left: 5px solid #e67e; 
+            border-right: 5px solid #e67e;
+            padding: 20px; 
+            border-radius: 50px; 
+            max-width: 600px; 
+            margin: 20px auto 40px auto; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .identity-card p { margin: 5px 0; font-size: 1.1em; }
+        .identity-card strong { color: #e67e; min-width: 100px; display: inline-block; }
+
+        /* Conteneur de la galerie */
+        .biographie-container { display: flex; flex-direction: column; gap: 30px; max-width: 900px; margin:0 auto 50px auto; }
+
+        /* Chaque bloc Photo + Texte */
+        .bio-card { display: flex; align-items: center; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .bio-card img { width: 180px; height: 180px; object-fit: cover; border-radius: 10%; border: 1px solid #e67e; margin-right: 30px; }
+
+        .bio-text { flex: 1; }
+        .bio-text h3 { margin-top: 0; color: #e67e; }
+
+        /* Tableau */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        th { background-color: #e67e; color: black; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+
+        @media (max-width: 600px) {
+            .bio-card { flex-direction: column; text-align: center; }
+            .bio-card img { margin-right: 0; margin-bottom: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Bienvenue sur mon site web</h1>
+    <div class="identity-card">
+        <h2>identitification</h2>
+        <p><strong>Nom :</strong> Kivuvu</p>
+         <p><strong>Postnom :</strong> Mampangala</p>
+        <p><strong>Prénom :</strong>Nathan</p>
+        <p><strong>Date de Naissance :</strong> 24 /04/2007</p>
+        <p><strong>Niveau d'etudes :</strong>UNIVERSITAIRE</p>
+        <p><strong>Nom de l'etablissement : </strong>UNIVERSITE DE LUBUMBASHI</p>
+        <p><strong>promotion: </strong>PREPARATOIRE ESI</p>
+    <h2>Ma progression en Images</h2>
+    
+    <div class="biographie-container">
+        <div class="bio-card">
+            <img src="c:\Users\VISION TAG\Desktop\index\photo 1.jpeg" alt="Moi à 3 ans">
+              <div class="bio-text">
+                <h3>Souvenir d'Enfance </h3>
+                <p>"Je suis né à Lubumbashi un certain 24 avril2007 precisement à lubumbashi."</p>
+            </div>
+        </div>
+
+        <div class="bio-card">
+            <img src="c:\Users\VISION TAG\Desktop\index\photo 2.jpeg" alt="Moi a un age un peu plus avancée">
+            <div class="bio-text">
+                <h3>Mon cursus scolaire</h3>
+                <p>"j'ai fais mes etudes primaire dans une bonne ecole et j'ai reussi avec brillot."</p>
+            </div>
+        </div>
+        <div class="bio-card">
+            <img src="c:\Users\VISION TAG\Desktop\index\photo3.jpeg" alt="Moi a un age un peu plus avancée">
+            <div class="bio-text">
+                <h3>Mon environnement</h3>
+                <p>"J’ai grandi et puis j'ai fais mes etudes humanitaire dans la même ecole et à present me voici a l'ecole des ingénieur"</p>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <h2>Mon tableau de 16 lignes et 4 Colonnes</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Colonne 1</th>
+                <th>Colonne 2</th>
+                <th>Colonne 3</th>
+                <th>Colonne 4</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Ligne1</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne2</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne3</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne4</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne5</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne6</td><td></td><td></td><td> </td></tr>
+            <tr><td>Ligne7</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne8</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne9</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne10</td><td></td><td></td></td><td></td></tr>
+            <tr><td>Ligne11</td><td></td></td><td></td><td></td></tr>
+            <tr><td>Ligne12</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne13</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne14</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne15</td><td></td><td></td><td></td></tr>
+            <tr><td>Ligne16</td><td></td><td></td><td></td></tr>
+            
+        </tbody>
+    </table>
+
+</body>
+</html>
+
+
